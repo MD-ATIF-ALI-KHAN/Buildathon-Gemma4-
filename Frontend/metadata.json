@@ -1,0 +1,6 @@
+{
+  "name": "EduFlow LMS",
+  "description": "An interactive, multi-portal K-12 Learning Management System containing Student, Teacher, Principal, and Parent dashboards alongside adaptive learning assessments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
